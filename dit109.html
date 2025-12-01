@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitLife - เว็บไซต์การออกกำลังกาย</title>
+    <link rel="stylesheet" href="exercise-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-dumbbell"></i>
+                <h2>FitLife</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">หน้าแรก</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#exercises" class="nav-link">ประเภทการออกกำลังกาย</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#benefits" class="nav-link">ประโยชน์</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#programs" class="nav-link">โปรแกรมการออกกำลังกาย</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#tips" class="nav-link">เคล็ดลับ</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">ติดต่อ</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="highlight">เปลี่ยนชีวิต</span> ด้วยการออกกำลังกาย
+                </h1>
+                <p class="hero-subtitle">
+                    เริ่มต้นการเดินทางสู่สุขภาพที่ดีและร่างกายที่แข็งแรงวันนี้
+                </p>
+                <p class="hero-description">
+                    การออกกำลังกายเป็นกุญแจสำคัญสู่ชีวิตที่มีสุขภาพดี ไม่ว่าคุณจะเป็นมือใหม่หรือนักกีฬามืออาชีพ 
+                    เรามีโปรแกรมและคำแนะนำที่เหมาะกับทุกคน
+                </p>
+                <div class="hero-buttons">
+                    <a href="#programs" class="btn btn-primary">
+                        <i class="fas fa-play"></i> เริ่มต้นเลย
+                    </a>
+                    <a href="#exercises" class="btn btn-secondary">
+                        <i class="fas fa-info-circle"></i> เรียนรู้เพิ่มเติม
+                    </a>
+                </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <i class="fas fa-users"></i>
+                    <h3>10,000+</h3>
+                    <p>สมาชิก</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-fire"></i>
+                    <h3>50+</h3>
+                    <p>โปรแกรมออกกำลังกาย</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-trophy"></i>
+                    <h3>95%</h3>
+                    <p>อัตราความสำเร็จ</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exercise Types Section -->
+    <section id="exercises" class="exercises">
+        <div class="container">
+            <div class="section-header">
+                <h2>ประเภทการออกกำลังกาย</h2>
+                <p>เลือกประเภทการออกกำลังกายที่เหมาะกับคุณ</p>
+            </div>
+            <div class="exercise-grid">
+                <div class="exercise-card">
+                    <div class="exercise-icon">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <h3>คาร์ดิโอ</h3>
+                    <p>การออกกำลังกายที่ช่วยเพิ่มอัตราการเต้นของหัวใจและเผาผลาญแคลอรี</p>
+                    <ul class="exercise-list">
+                        <li><i class="fas fa-check"></i> วิ่ง</li>
+                        <li><i class="fas fa-check"></i> ปั่นจักรยาน</li>
+                        <li><i class="fas fa-check"></i> ว่ายน้ำ</li>
+                        <li><i class="fas fa-check"></i> กระโดดเชือก</li>
+                    </ul>
+                    <div class="exercise-benefit">
+                        <i class="fas fa-heart"></i>
+                        <span>เผาผลาญ 300-600 แคลอรี/ชั่วโมง</span>
+                    </div>
+                </div>
+
+                <div class="exercise-card">
+                    <div class="exercise-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>เวทเทรนนิ่ง</h3>
+                    <p>การฝึกความแข็งแรงของกล้ามเนื้อด้วยน้ำหนักและอุปกรณ์</p>
+                    <ul class="exercise-list">
+                        <li><i class="fas fa-check"></i> ยกน้ำหนัก</li>
+                        <li><i class="fas fa-check"></i> Bodyweight</li>
+                        <li><i class="fas fa-check"></i> Resistance Band</li>
+                        <li><i class="fas fa-check"></i> Functional Training</li>
+                    </ul>
+                    <div class="exercise-benefit">
+                        <i class="fas fa-muscle"></i>
+                        <span>เพิ่มมวลกล้ามเนื้อและความแข็งแรง</span>
+                    </div>
+                </div>
+
+                <div class="exercise-card">
+                    <div class="exercise-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>โยคะ & พิลาทิส</h3>
+                    <p>การออกกำลังกายที่เน้นความยืดหยุ่นและความสมดุลของร่างกาย</p>
+                    <ul class="exercise-list">
+                        <li><i class="fas fa-check"></i> โยคะ</li>
+                        <li><i class="fas fa-check"></i> พิลาทิส</li>
+                        <li><i class="fas fa-check"></i> Stretching</li>
+                        <li><i class="fas fa-check"></i> Meditation</li>
+                    </ul>
+                    <div class="exercise-benefit">
+                        <i class="fas fa-spa"></i>
+                        <span>ลดความเครียดและเพิ่มความยืดหยุ่น</span>
+                    </div>
+                </div>
+
+                <div class="exercise-card">
+                    <div class="exercise-icon">
+                        <i class="fas fa-fist-raised"></i>
+                    </div>
+                    <h3>ศิลปะการต่อสู้</h3>
+                    <p>การออกกำลังกายที่รวมความแข็งแรง ความเร็ว และเทคนิค</p>
+                    <ul class="exercise-list">
+                        <li><i class="fas fa-check"></i> มวยไทย</li>
+                        <li><i class="fas fa-check"></i> มวยสากล</li>
+                        <li><i class="fas fa-check"></i> Jiu-Jitsu</li>
+                        <li><i class="fas fa-check"></i> Kickboxing</li>
+                    </ul>
+                    <div class="exercise-benefit">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>เพิ่มความมั่นใจและป้องกันตัว</span>
+                    </div>
+                </div>
+
+                <div class="exercise-card">
+                    <div class="exercise-icon">
+                        <i class="fas fa-swimmer"></i>
+                    </div>
+                    <h3>กีฬาทางน้ำ</h3>
+                    <p>การออกกำลังกายในน้ำที่ช่วยลดแรงกระแทกต่อข้อต่อ</p>
+                    <ul class="exercise-list">
+                        <li><i class="fas fa-check"></i> ว่ายน้ำ</li>
+                        <li><i class="fas fa-check"></i> Aqua Aerobics</li>
+                        <li><i class="fas fa-check"></i> Water Jogging</li>
+                        <li><i class="fas fa-check"></i> กระโดดน้ำ</li>
+                    </ul>
+                    <div class="exercise-benefit">
+                        <i class="fas fa-water"></i>
+                        <span>เหมาะสำหรับทุกวัยและทุกสภาพร่างกาย</span>
+                    </div>
+                </div>
+
+                <div class="exercise-card">
+                    <div class="exercise-icon">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <h3>กีฬากลางแจ้ง</h3>
+                    <p>การออกกำลังกายท่ามกลางธรรมชาติที่ช่วยเพิ่มความสุข</p>
+                    <ul class="exercise-list">
+                        <li><i class="fas fa-check"></i> เดินป่า</li>
+                        <li><i class="fas fa-check"></i> ปีนเขา</li>
+                        <li><i class="fas fa-check"></i> วิ่งเทรล</li>
+                        <li><i class="fas fa-check"></i> ปั่นจักรยาน</li>
+                    </ul>
+                    <div class="exercise-benefit">
+                        <i class="fas fa-sun"></i>
+                        <span>ได้รับวิตามิน D และอากาศบริสุทธิ์</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="benefits">
+        <div class="container">
+            <div class="section-header">
+                <h2>ประโยชน์ของการออกกำลังกาย</h2>
+                <p>ทำไมการออกกำลังกายจึงสำคัญต่อสุขภาพของคุณ</p>
+            </div>
+            <div class="benefits-content">
+                <div class="benefits-grid">
+                    <div class="benefit-item">
+                        <div class="benefit-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h3>สุขภาพหัวใจดีขึ้น</h3>
+                        <p>การออกกำลังกายช่วยให้หัวใจแข็งแรง ลดความเสี่ยงโรคหัวใจและหลอดเลือด</p>
+                    </div>
+
+                    <div class="benefit-item">
+                        <div class="benefit-icon">
+                            <i class="fas fa-weight"></i>
+                        </div>
+                        <h3>ควบคุมน้ำหนัก</h3>
+                        <p>ช่วยเผาผลาญแคลอรีและควบคุมน้ำหนักให้อยู่ในเกณฑ์ปกติ</p>
+                    </div>
+
+                    <div class="benefit-item">
+                        <div class="benefit-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>เพิ่มพลังสมอง</h3>
+                        <p>กระตุ้นการทำงานของสมอง เพิ่มความจำและความสามารถในการเรียนรู้</p>
+                    </div>
+
+                    <div class="benefit-item">
+                        <div class="benefit-icon">
+                            <i class="fas fa-moon"></i>
+                        </div>
+                        <h3>นอนหลับดีขึ้น</h3>
+                        <p>ช่วยให้หลับลึกและหลับสบายมากขึ้น ตื่นมาพร้อมพลังงานเต็มที่</p>
+                    </div>
+
+                    <div class="benefit-item">
+                        <div class="benefit-icon">
+                            <i class="fas fa-smile"></i>
+                        </div>
+                        <h3>อารมณ์ดีขึ้น</h3>
+                        <p>หลั่งสารเอ็นดอร์ฟินที่ช่วยลดความเครียดและเพิ่มความสุข</p>
+                    </div>
+
+                    <div class="benefit-item">
+                        <div class="benefit-icon">
+                            <i class="fas fa-bone"></i>
+                        </div>
+                        <h3>กระดูกแข็งแรง</h3>
+                        <p>เพิ่มความหนาแน่นของกระดูกและลดความเสี่ยงโรคกระดูกพรุน</p>
+                    </div>
+
+                    <div class="benefit-item">
+                        <div class="benefit-icon">
+                            <i class="fas fa-shield-virus"></i>
+                        </div>
+                        <h3>ภูมิคุ้มกันดีขึ้น</h3>
+                        <p>เสริมสร้างระบบภูมิคุ้มกันให้แข็งแรง ป้องกันโรคต่างๆ</p>
+                    </div>
+
+                    <div class="benefit-item">
+                        <div class="benefit-icon">
+                            <i class="fas fa-battery-full"></i>
+                        </div>
+                        <h3>พลังงานเพิ่มขึ้น</h3>
+                        <p>เพิ่มระดับพลังงานในแต่ละวัน ทำให้รู้สึกกระปรี้กระเปร่า</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="programs">
+        <div class="container">
+            <div class="section-header">
+                <h2>โปรแกรมการออกกำลังกาย</h2>
+                <p>เลือกโปรแกรมที่เหมาะกับเป้าหมายและระดับของคุณ</p>
+            </div>
+            <div class="programs-grid">
+                <div class="program-card">
+                    <div class="program-badge">สำหรับผู้เริ่มต้น</div>
+                    <div class="program-header">
+                        <i class="fas fa-seedling"></i>
+                        <h3>โปรแกรมเริ่มต้น</h3>
+                        <p class="program-duration">4 สัปดาห์</p>
+                    </div>
+                    <div class="program-content">
+                        <ul class="program-features">
+                            <li><i class="fas fa-check-circle"></i> 3 วันต่อสัปดาห์</li>
+                            <li><i class="fas fa-check-circle"></i> 30 นาทีต่อวัน</li>
+                            <li><i class="fas fa-check-circle"></i> วิดีโอสอนแบบละเอียด</li>
+                            <li><i class="fas fa-check-circle"></i> ไม่ต้องใช้อุปกรณ์</li>
+                            <li><i class="fas fa-check-circle"></i> ติดตามความคืบหน้า</li>
+                        </ul>
+                        <div class="program-focus">
+                            <strong>เน้น:</strong> ความแข็งแรงพื้นฐาน, ความยืดหยุ่น, ความอดทน
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-program">เริ่มโปรแกรม</a>
+                </div>
+
+                <div class="program-card featured">
+                    <div class="program-badge">ยอดนิยม</div>
+                    <div class="program-header">
+                        <i class="fas fa-fire"></i>
+                        <h3>โปรแกรมลดน้ำหนัก</h3>
+                        <p class="program-duration">8 สัปดาห์</p>
+                    </div>
+                    <div class="program-content">
+                        <ul class="program-features">
+                            <li><i class="fas fa-check-circle"></i> 5 วันต่อสัปดาห์</li>
+                            <li><i class="fas fa-check-circle"></i> 45-60 นาทีต่อวัน</li>
+                            <li><i class="fas fa-check-circle"></i> คาร์ดิโอ + เวทเทรนนิ่ง</li>
+                            <li><i class="fas fa-check-circle"></i> แผนอาหารแนะนำ</li>
+                            <li><i class="fas fa-check-circle"></i> กลุ่มสนับสนุนออนไลน์</li>
+                        </ul>
+                        <div class="program-focus">
+                            <strong>เน้น:</strong> เผาผลาญแคลอรี, เพิ่มมวลกล้ามเนื้อ, ลดไขมัน
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-program">เริ่มโปรแกรม</a>
+                </div>
+
+                <div class="program-card">
+                    <div class="program-badge">สำหรับผู้เชี่ยวชาญ</div>
+                    <div class="program-header">
+                        <i class="fas fa-trophy"></i>
+                        <h3>โปรแกรมเพิ่มกล้ามเนื้อ</h3>
+                        <p class="program-duration">12 สัปดาห์</p>
+                    </div>
+                    <div class="program-content">
+                        <ul class="program-features">
+                            <li><i class="fas fa-check-circle"></i> 6 วันต่อสัปดาห์</li>
+                            <li><i class="fas fa-check-circle"></i> 60-90 นาทีต่อวัน</li>
+                            <li><i class="fas fa-check-circle"></i> Split Training</li>
+                            <li><i class="fas fa-check-circle"></i> โปรตีนและโภชนาการ</li>
+                            <li><i class="fas fa-check-circle"></i> โค้ชส่วนตัว</li>
+                        </ul>
+                        <div class="program-focus">
+                            <strong>เน้น:</strong> เพิ่มมวลกล้ามเนื้อ, ความแข็งแรง, รูปร่าง
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-program">เริ่มโปรแกรม</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tips Section -->
+    <section id="tips" class="tips">
+        <div class="container">
+            <div class="section-header">
+                <h2>เคล็ดลับการออกกำลังกาย</h2>
+                <p>คำแนะนำจากผู้เชี่ยวชาญเพื่อให้คุณได้ผลลัพธ์ที่ดีที่สุด</p>
+            </div>
+            <div class="tips-content">
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <div class="tip-number">01</div>
+                        <h3>เริ่มต้นอย่างค่อยเป็นค่อยไป</h3>
+                        <p>อย่าเริ่มต้นด้วยการออกกำลังกายหนักเกินไป เริ่มจากเบาๆ แล้วค่อยๆ เพิ่มความเข้มข้น</p>
+                    </div>
+
+                    <div class="tip-card">
+                        <div class="tip-number">02</div>
+                        <h3>วอร์มอัพและคูลดาวน์</h3>
+                        <p>วอร์มอัพก่อนออกกำลังกายและคูลดาวน์หลังเสร็จเสมอ เพื่อป้องกันการบาดเจ็บ</p>
+                    </div>
+
+                    <div class="tip-card">
+                        <div class="tip-number">03</div>
+                        <h3>ดื่มน้ำให้เพียงพอ</h3>
+                        <p>ดื่มน้ำก่อน ระหว่าง และหลังออกกำลังกาย เพื่อป้องกันการขาดน้ำ</p>
+                    </div>
+
+                    <div class="tip-card">
+                        <div class="tip-number">04</div>
+                        <h3>ฟังร่างกายของคุณ</h3>
+                        <p>หยุดพักเมื่อรู้สึกเจ็บหรือเหนื่อยเกินไป การพักผ่อนก็สำคัญเท่ากับการออกกำลังกาย</p>
+                    </div>
+
+                    <div class="tip-card">
+                        <div class="tip-number">05</div>
+                        <h3>ตั้งเป้าหมายที่ชัดเจน</h3>
+                        <p>ตั้งเป้าหมายที่สามารถวัดผลได้ เช่น ลดน้ำหนัก 5 กิโลกรัมใน 3 เดือน</p>
+                    </div>
+
+                    <div class="tip-card">
+                        <div class="tip-number">06</div>
+                        <h3>ทำอย่างสม่ำเสมอ</h3>
+                        <p>ความสม่ำเสมอสำคัญกว่าความเข้มข้น ออกกำลังกายเป็นประจำจะได้ผลดีกว่า</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>ติดต่อเรา</h2>
+                <p>พร้อมให้คำปรึกษาและตอบคำถามของคุณ</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>ข้อมูลการติดต่อ</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>อีเมล</h4>
+                            <p>info@fitlife.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>โทรศัพท์</h4>
+                            <p>02-123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>ที่อยู่</h4>
+                            <p>123 ถนนสุขุมวิท กรุงเทพมหานคร 10110</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-line"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>ส่งข้อความถึงเรา</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="ชื่อ-นามสกุล" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="อีเมล" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="เบอร์โทรศัพท์">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="ข้อความ" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i> ส่งข้อความ
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-dumbbell"></i>
+                        <h3>FitLife</h3>
+                    </div>
+                    <p>เปลี่ยนชีวิตด้วยการออกกำลังกาย เริ่มต้นวันนี้เพื่อสุขภาพที่ดีในอนาคต</p>
+                </div>
+                <div class="footer-section">
+                    <h4>ลิงก์ด่วน</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">หน้าแรก</a></li>
+                        <li><a href="#exercises">ประเภทการออกกำลังกาย</a></li>
+                        <li><a href="#benefits">ประโยชน์</a></li>
+                        <li><a href="#programs">โปรแกรม</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>ติดตามเรา</h4>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-line"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 FitLife. สงวนลิขสิทธิ์.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="exercise-script.js"></script>
+</body>
+</html>
